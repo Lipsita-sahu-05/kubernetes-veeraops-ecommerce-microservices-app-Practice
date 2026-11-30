@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: furniture
-        image: 492683309443.dkr.ecr.us-east-1.amazonaws.com/shopping-site-furniture:ad9eed561c73fb3be0bf28656bd6d747e5e26ca5
+        image: 062341576921.dkr.ecr.us-east-1.amazonaws.com/shopping-site-furniture:5a40d48ee375217bef9c8358b5b75d729cfaea1b
         ports:
         - containerPort: 80
 ---
