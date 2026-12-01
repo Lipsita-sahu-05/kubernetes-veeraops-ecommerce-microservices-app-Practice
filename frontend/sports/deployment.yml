@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: sports
-        image: 062341576921.dkr.ecr.us-east-1.amazonaws.com/shopping-site-sports:5a40d48ee375217bef9c8358b5b75d729cfaea1b
+        image: 943553143518.dkr.ecr.us-east-1.amazonaws.com/shopping-site-sports:e11370a14e111c102d4e564fcc7526d293c29e7a
         ports:
         - containerPort: 80
 ---
