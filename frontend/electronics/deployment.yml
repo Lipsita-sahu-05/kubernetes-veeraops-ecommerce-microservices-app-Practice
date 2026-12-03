@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: electronics
-        image: 354630286474.dkr.ecr.us-east-1.amazonaws.com/shopping-site-electronics:4e54befcf53e93a29c2057e64286cb16a874eee0
+        image: 637423197349.dkr.ecr.us-east-1.amazonaws.com/shopping-site-electronics:620d9987f11823d32f059dbd05bd64621aeae783
         ports:
         - containerPort: 80
 ---
