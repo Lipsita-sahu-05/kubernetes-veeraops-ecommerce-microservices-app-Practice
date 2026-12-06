@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: fashion
-        image: 637423197349.dkr.ecr.us-east-1.amazonaws.com/shopping-site-fashion:620d9987f11823d32f059dbd05bd64621aeae783
+        image: 962698760434.dkr.ecr.us-east-1.amazonaws.com/shopping-site-fashion:23e9abe6917610a590239ce99554376ab9bad3cd
         ports:
         - containerPort: 80
 ---
